@@ -8,7 +8,7 @@ function Posts({ posts }) {
     const [eyesCount,setEyesCount]=useState(0);
 
   return (
-    <div className="">
+    < >
       <h1>Posts</h1>
       
         {posts.map((post) => {
@@ -36,7 +36,7 @@ function Posts({ posts }) {
           );
         })}
      
-    </div>
+    </>
   );
 }
 

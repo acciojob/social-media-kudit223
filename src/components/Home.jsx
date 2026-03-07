@@ -5,10 +5,10 @@ import Posts from "./Posts";
 function Home({setPosts,posts}){
 
     return(
-        <div className="">
+        <>
             <CreateNewPost posts={posts} setPosts={setPosts}/>
             <Posts posts={posts}/>
-        </div>
+        </>
     )
 }
 
