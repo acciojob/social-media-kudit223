@@ -6,16 +6,17 @@ function Posts({ posts }) {
     const [heartCount,setHeartCount]=useState(0);
     const [rocketCount,setRocketCount]=useState(0);
     const [eyesCount,setEyesCount]=useState(0);
-    
+
   return (
-    <div>
+    <div className="">
       <h1>Posts</h1>
-      <div className="posts-list" style={{ paddingTop: "10px" }}>
+      
         {posts.map((post) => {
           return (
             <div
               style={{ padding: "10px", border: "1px solid grey" }}
               key={post.id}
+              className="posts-list"
             >
               <h3>{post.title}</h3>
               <p>{`by ${post.author}`}</p>
@@ -34,7 +35,7 @@ function Posts({ posts }) {
             </div>
           );
         })}
-      </div>
+     
     </div>
   );
 }
