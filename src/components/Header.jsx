@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <div style={{ backgroundColor: "violet", }}>
+    <>
       <h1>GenZ</h1>
       <div style={{display:'flex',gap:'20px'}}>
 
@@ -12,7 +12,7 @@ function Header() {
       <Link to="/notifications">Notifications</Link>
       <Link to="/notifications">Refresh Notifications</Link>
       </div>
-    </div>
+    </>
   );
 }
 
